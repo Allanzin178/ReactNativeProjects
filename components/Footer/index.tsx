@@ -1,0 +1,24 @@
+import { StyleSheet, Text, View } from "react-native"
+
+function Footer(){
+    return (
+        <View style={styles.footer}>
+            <Text style={styles.footerText}>
+                Projeto ficticio e sem fins comerciais.
+            </Text>
+        </View>
+    )
+}
+
+export const styles = StyleSheet.create({
+  footer: {
+    width: '80%'
+  },
+  footerText: {
+    textAlign: 'center',
+    color: '#98A0A8',
+    fontSize: 12.5
+  }
+})
+
+export default Footer

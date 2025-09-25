@@ -6,7 +6,7 @@ type fokusButton = {
     display: string
 }
 
-export default function FokusButton({ active, onPress, display }: fokusButton){
+export default function ActionButton({ active, onPress, display }: fokusButton){
     return (
         <Pressable
             style={active ? styles.contextButtonActive : null}
